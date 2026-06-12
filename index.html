@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech Dashboard - NeoBank</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] font-sans min-h-screen flex flex-col md:flex-row">
+
+    <aside class="w-full md:w-64 bg-[#0b1120] border-b md:border-b-0 md:border-r border-[#334155] p-6 flex flex-col justify-between shrink-0">
+        <div>
+            <div class="text-2xl font-extrabold text-[#818cf8] mb-8 flex items-center gap-3">
+                <i class="fas fa-layer-group"></i>
+                NeoBank
+            </div>
+            <nav>
+                <ul class="flex md:flex-col gap-2 overflow-x-auto md:overflow-x-visible pb-3 md:pb-0 scrollbar-hide">
+                    <li class="shrink-0 md:w-full">
+                        <a href="#" class="nav-link active flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold transition-all">
+                            <i class="fas fa-chart-pie"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="shrink-0 md:w-full">
+                        <a href="#" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-[#94a3b8] hover:text-[#818cf8] transition-all">
+                            <i class="fas fa-wallet"></i> Carteira
+                        </a>
+                    </li>
+                    <li class="shrink-0 md:w-full">
+                        <a href="#" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-[#94a3b8] hover:text-[#818cf8] transition-all">
+                            <i class="fas fa-credit-card"></i> Cartões
+                        </a>
+                    </li>
+                    <li class="shrink-0 md:w-full">
+                        <a href="#" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-[#94a3b8] hover:text-[#818cf8] transition-all">
+                            <i class="fas fa-piggy-bank"></i> Poupança
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="flex-1 p-6 md:p-10 max-w-6xl mx-auto w-full">
+        <header class="flex justify-between items-center mb-8">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold tracking-tight">Boa noite, Felipe</h1>
+                <p class="text-sm text-[#94a3b8] mt-1">Seu resumo financeiro está atualizado.</p>
+            </div>
+            <div class="user-profile">
+                <div class="w-11 h-11 bg-[#818cf8] text-[#0f172a] font-bold rounded-full flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    FS
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="lg:col-span-2 flex flex-col gap-6">
+                <div class="bg-gradient-to-br from-[#4f46e5] to-[#7c3aed] p-6 rounded-[24px] shadow-xl relative overflow-hidden group">
+                    <p class="text-sm text-white/80 font-medium">Saldo Total</p>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-white my-3 tracking-tight">R$ 12.450,80</h2>
+                    
+                    <div class="flex flex-wrap gap-3 mt-4">
+                        <button class="btn-action bg-white/10 hover:bg-white/20 border border-white/10 text-white px-4 py-2.5 rounded-xl text-sm font-medium flex items-center gap-2 transition-all">
+                            <i class="fas fa-arrow-up"></i> Enviar
+                        </button>
+                        <button class="btn-action bg-white/10 hover:bg-white/20 border border-white/10 text-white px-4 py-2.5 rounded-xl text-sm font-medium flex items-center gap-2 transition-all">
+                            <i class="fas fa-plus"></i> Adicionar
+                        </button>
+                        <button class="btn-action bg-white/10 hover:bg-white/20 border border-white/10 text-white px-4 py-2.5 rounded-xl text-sm font-medium flex items-center gap-2 transition-all">
+                            <i class="fas fa-qrcode"></i> Pix
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-[#1e293b] p-5 rounded-[24px] border border-[#334155] shadow-md">
+                        <p class="text-xs text-[#94a3b8] font-medium uppercase tracking-wider">Ganhos Mensais</p>
+                        <h3 class="text-[#4ade80] text-xl font-bold mt-2">+ R$ 4.200,00</h3>
+                    </div>
+                    <div class="bg-[#1e293b] p-5 rounded-[24px] border border-[#334155] shadow-md">
+                        <p class="text-xs text-[#94a3b8] font-medium uppercase tracking-wider">Gastos Mensais</p>
+                        <h3 class="text-[#f8fafc] text-xl font-bold mt-2">- R$ 1.840,00</h3>
+                    </div>
+                </div>
+            </div>
+
+            <section class="bg-[#1e293b] p-6 rounded-[24px] border border-[#334155] shadow-xl">
+                <h3 class="text-base font-bold mb-5 tracking-wide">Transações Recentes</h3>
+
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center py-2 border-b border-[#334155]/60 last:border-none pb-4 last:pb-0">
+                        <div class="flex gap-3 items-center">
+                            <div class="w-10 h-10 bg-[#2d3748] text-[#818cf8] rounded-xl flex items-center justify-center shrink-0">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Amazon Prime</p>
+                                <p class="text-xs text-[#94a3b8] mt-0.5">Hoje, 10:15</p>
+                            </div>
+                        </div>
+                        <p class="text-sm font-medium text-[#f8fafc]">- R$ 14,90</p>
+                    </div>
+
+                    <div class="flex justify-between items-center py-2 border-b border-[#334155]/60 last:border-none pb-4 last:pb-0">
+                        <div class="flex gap-3 items-center">
+                            <div class="w-10 h-10 bg-[#2d3748] text-[#818cf8] rounded-xl flex items-center justify-center shrink-0">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Posto Shell</p>
+                                <p class="text-xs text-[#94a3b8] mt-0.5">Ontem, 18:45</p>
+                            </div>
+                        </div>
+                        <p class="text-sm font-medium text-[#f8fafc]">- R$ 250,00</p>
+                    </div>
+
+                    <div class="flex justify-between items-center py-2 last:border-none">
+                        <div class="flex gap-3 items-center">
+                            <div class="w-10 h-10 bg-[#2d3748] text-[#818cf8] rounded-xl flex items-center justify-center shrink-0">
+                                <i class="fas fa-user-friends"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Transferência de Ana</p>
+                                <p class="text-xs text-[#94a3b8] mt-0.5">12 Out, 14:20</p>
+                            </div>
+                        </div>
+                        <p class="text-sm font-bold text-[#4ade80]">+ R$ 120,00</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
